@@ -450,7 +450,3 @@ For issues, questions, or suggestions:
 - **Flutter Community** for excellent packages
 - **Arduino** for microcontroller support
 - **TensorFlow** for ML capabilities
-
----
-
-**Made with ❤️ for Safety & Care**
